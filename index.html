@@ -1483,12 +1483,12 @@
 
     // ─── CATEGORY RULES ───
     const CATEGORY_RULES = [
-      { category: 'Rent', keywords: ['rent', 'landlord', 'property management', 'lease', 'edward(landlord)'] },
-      { category: 'Savings', keywords: ['investment ws', 'ws investments', 'wealthsimple', 'questrade', 'rbc direct invest', 'td direct invest', 'etf', 'rrsp', 'tfsa', 'fhsa', 'resp', 'robo advisor', 'vanguard', 'blackrock', 'fidelity invest'] },
+      { category: 'Rent', keywords: ['rent', 'landlord', 'property management', 'lease', 'edward(landlord)', 'zillow', 'apartments.com', 'avail ', 'cozy ', 'rentpayment', 'buildium', 'appfolio', 'yardi', 'zumper', 'realpage', 'hoa ', 'condo fee', 'strata', 'common charges'] },
+      { category: 'Savings', keywords: ['investment ws', 'ws investments', 'wealthsimple', 'questrade', 'rbc direct invest', 'td direct invest', 'etf', 'rrsp', 'tfsa', 'fhsa', 'resp', 'robo advisor', 'vanguard', 'blackrock', 'fidelity invest', 'charles schwab', 'schwab', 'robinhood', 'etrade', 'e*trade', 'merrill', 'ameritrade', 'td ameritrade', 'webull', 'sofi invest', 'betterment', 'acorns', 'stash invest', '401k', '401(k)', 'roth ira', 'ira contrib', '529 plan', 'vanguard', 'ishares'] },
       { category: 'CC Payment', keywords: ['rbc credit card', 'inter-fi fund tr dr amex', 'inter-fi fund tr dr', 'misc payment rbc credit', 'misc payment amex', 'misc payment visa', 'visa payment', 'amex payment', 'mastercard payment', 'credit card payment', 'card payment', 'payment - thank you', 'payment received'] },
-      { category: 'Bills & Loans', keywords: ['nslsc', 'student loan', 'osap', 'hydro', 'utility', 'utilitybill', 'provident', 'enbridge', 'hydroquebec', 'electricity', 'insurance', 'internet', 'phone bill', 'telus', 'rogers', 'bell ', 'fido', 'koodo', 'public mobile', 'shaw', 'videotron', 'eastlink', 'loan repay', 'mortgage', 'manulife', 'tangerine', 'simplii', 'city of ', 'municipality', 'property tax'] },
-      { category: 'Subscriptions', keywords: ['netflix', 'spotify', 'apple.com/bill', 'apple one', 'disney+', 'disney plus', 'hulu', 'amazon prime', 'prime member', 'youtube premium', 'google one', 'hbo', 'crave', 'paramount', 'adobe', 'dropbox', 'icloud', 'google storage', 'chatgpt', 'openai', 'microsoft 365', 'gym membership', 'planet fitness', 'anytime fitness', 'goodlife', 'equinox', 'crunchbase', 'patreon', 'substack', 'duolingo', 'calm', 'headspace', 'uber one', 'instacart express'] },
-      { category: 'Health', keywords: ['pharmacy', 'shoppers drug', 'rexall', 'london drugs', 'jean coutu', 'uniprix', 'pharma', 'clinic', 'medical', 'dental', 'optometrist', 'vision', 'physio', 'physiotherapy', 'massage', 'myodetox', 'emkiro', 'chiroprac', 'therapist', 'counsell', 'mental health', 'hospital', 'lab ', 'lifelabs', 'dynacare', 'doctor', 'health service', 'wellness', 'vitamins', 'supplement', 'sports med', 'nurse', 'walk-in', 'medic'] },
+      { category: 'Bills & Loans', keywords: ['nslsc', 'student loan', 'osap', 'hydro', 'utility', 'utilitybill', 'provident', 'enbridge', 'hydroquebec', 'electricity', 'insurance', 'internet', 'phone bill', 'telus', 'rogers', 'bell ', 'fido', 'koodo', 'public mobile', 'shaw', 'videotron', 'eastlink', 'loan repay', 'mortgage', 'manulife', 'tangerine', 'simplii', 'city of ', 'municipality', 'property tax', 'pg&e', 'pge', 'con edison', 'coned', 'comed', 'duke energy', 'dominion energy', 'southern cal edison', 'sce ', 'national grid', 'eversource', 'xcel energy', 'pacific gas', 'water utility', 'sewer', 'waste management', 'xfinity', 'comcast', 'spectrum', 'at&t', 'att ', 'verizon', 't-mobile', 'tmobile', 'sprint', 'metro pcs', 'metropcs', 'cricket wireless', 'mint mobile', 'visible ', 'google fi', 'cox comm', 'frontier comm', 'centurylink', 'windstream', 'optimum', 'altice', 'bt ', 'sky tv', 'vodafone', 'ee ', 'three ', 'o2 ', 'optus', 'telstra', 'student loan', 'sallie mae', 'navient', 'nelnet', 'fedloan', 'great lakes', 'mohela'] },
+      { category: 'Subscriptions', keywords: ['netflix', 'spotify', 'apple.com/bill', 'apple one', 'disney+', 'disney plus', 'hulu', 'amazon prime', 'prime member', 'youtube premium', 'google one', 'hbo', 'crave', 'paramount', 'adobe', 'dropbox', 'icloud', 'google storage', 'chatgpt', 'openai', 'microsoft 365', 'gym membership', 'planet fitness', 'anytime fitness', 'goodlife', 'equinox', 'crunchbase', 'patreon', 'substack', 'duolingo', 'calm', 'headspace', 'uber one', 'instacart express', 'peacock', 'discovery+', 'apple tv', 'apple music', 'tidal', 'audible', 'kindle unlimited', 'linkedin premium', 'the athletic', 'nyt ', 'new york times', 'washington post', 'wall street journal', 'wsj', 'medium ', 'notion', 'figma', 'canva', 'grammarly', 'dashlane', '1password', 'nordvpn', 'expressvpn', 'surfshark', 'github', 'aws ', 'twitch', 'crunchyroll', 'funimation'] },
+      { category: 'Health', keywords: ['pharmacy', 'shoppers drug', 'rexall', 'london drugs', 'jean coutu', 'uniprix', 'pharma', 'clinic', 'medical', 'dental', 'optometrist', 'vision', 'physio', 'physiotherapy', 'massage', 'myodetox', 'emkiro', 'chiroprac', 'therapist', 'counsell', 'mental health', 'hospital', 'lab ', 'lifelabs', 'dynacare', 'doctor', 'health service', 'wellness', 'vitamins', 'supplement', 'sports med', 'nurse', 'walk-in', 'medic', 'cvs', 'walgreens', 'rite aid', 'kaiser', 'cigna', 'aetna', 'united health', 'anthem', 'blue cross', 'blue shield', 'humana', 'labcorp', 'quest diagnostics', 'zocdoc', 'teladoc', 'one medical', 'planned parenthood', 'lenscrafters', 'pearle vision', 'boots pharmacy', 'superdrug'] },
       { category: 'Travel', keywords: ['airbnb', 'hotel', 'motel', 'inn ', 'lodge', 'marriott', 'hilton', 'hyatt', 'four seasons', 'fairmont', 'sheraton', 'westin', 'radisson', 'holiday inn', 'expedia', 'booking.com', 'hotels.com', 'priceline', 'trivago', 'vrbo', 'worldmark', 'resort', 'vacation', 'rental car', 'enterprise rent', 'hertz', 'avis', 'budget car', 'national car', 'via rail', 'amtrak', 'greyhound', 'megabus',
         // Airlines (common names + generic)
         'airlines', 'airways', 'airline', 'airfare',
@@ -1508,12 +1508,16 @@
         'voila', 'goodfood', 'instacart', 'walmart groceries',
         // other grocery-only banners
         'organic garage', 'well.ca',
+        // US grocery chains
+        'kroger', 'publix', 'heb ', 'h-e-b', 'albertson', 'aldi', 'wegman', 'piggly', 'winco', 'sprouts', 'food lion', 'giant food', 'giant eagle', 'stop & shop', 'stop and shop', 'shaws ', 'shaw\'s', 'meijer', 'hy-vee', 'hyvee', 'winn-dixie', 'winn dixie', 'harris teeter', 'fred meyer', 'ralphs', 'vons ', 'jewel-osco', 'jewel osco', 'acme market', 'bi-lo', 'food4less', 'food 4 less', 'lucky super', 'market basket', 'stater bro', 'trader joe',
+        // International
+        'tesco', 'sainsbury', 'asda', 'waitrose', 'morrisons', 'lidl', 'aldi ', 'coles ', 'woolworths', 'pak n save', 'countdown', 'carrefour', 'leclerc', 'intermarche', 'monoprix', 'spar ',
       ]},
       { category: 'Food', keywords: [
         // delivery (restaurant food)
-        'uber eats', 'ubereats', 'doordash', 'skip the dishes', 'skipthedishes', 'grubhub', 'postmates',
+        'uber eats', 'ubereats', 'doordash', 'skip the dishes', 'skipthedishes', 'grubhub', 'postmates', 'deliveroo', 'just eat', 'justeat', 'foodpanda', 'swiggy', 'zomato', 'menulog', 'seamless', 'caviar', 'ritual', 'fantuan',
         // fast food / chains
-        'mcdonald', 'tim horton', 'subway', 'chipotle', 'wendy', 'burger king', 'harveys', 'a&w', 'popeye', 'kfc ', 'pizza pizza', 'domino', 'papa john', 'five guys', 'shake shack', 'dairy queen', 'dairy queen', 'the works', 'mary brown', 'new york fries',
+        'mcdonald', 'tim horton', 'subway', 'chipotle', 'wendy', 'burger king', 'harveys', 'a&w', 'popeye', 'kfc ', 'pizza pizza', 'domino', 'papa john', 'five guys', 'shake shack', 'dairy queen', 'the works', 'mary brown', 'new york fries', 'chick-fil-a', 'chickfila', 'chik fil', 'taco bell', 'arby', 'jack in the box', 'in-n-out', 'in n out', 'whataburger', 'wingstop', 'raising cane', 'panda express', 'panera', 'chipotle', 'qdoba', 'el pollo', 'jersey mike', 'jimmy john', 'jason deli', 'firehouse sub', 'sweetgreen', 'cava ', 'nando', 'greggs', 'pret a manger', 'itsu', 'wagamama', 'yo sushi',
         // coffee
         'starbucks', 'second cup', 'country style', 'coffee', 'cafe ', 'bakery', 'patisserie', 'croissanterie',
         // restaurants / dining (broad keywords)
@@ -1527,14 +1531,14 @@
         'parking', 'honk mobile', 'green p', 'indigo park', 'impark', 'ace parking',
         'gas station', 'shell ', 'esso ', 'petro-can', 'petro can', 'chevron ', 'bp ', 'fuel', 'ultramar', 'pioneer gas', 'husky ',
         'upe express', 'up express', 'pearson', 'porter ', 'airporter',
-        'car wash', 'jiffy lube', 'canadian tire oil',
+        'car wash', 'jiffy lube', 'canadian tire oil', 'mta ', 'bart ', 'cta ', 'wmata', 'caltrain', 'metra', 'metro north', 'lirr', 'nj transit', 'njtransit', 'path ', 'metro card', 'metrocard', 'clipper card', 'ventra', 'charlie card', 'breeze card', 'orca card', 'smartrip', 'septa', 'mbta', 'dart ', 'trimet', 'sound transit', 'tfl ', 'oyster', 'transport for london', 'citymapper', 'bird ', 'lime scooter', 'spin scooter', 'exxon', 'mobil ', 'sunoco', 'marathon', 'circle k gas', 'speedway', 'racetrac', 'wawa gas', 'sheetz gas', 'kwik trip', 'quiktrip',
       ]},
       { category: 'Shopping', keywords: [
         'amazon', 'amzn', 'walmart', 'target ', 'best buy', 'ikea', 'zara', 'h&m ', 'uniqlo', 'nike', 'adidas', 'lululemon', 'sport chek', 'atmosphere',
         'apple store', 'etsy', 'ebay', 'shopify', 'indigo ', 'chapters', 'winners', 'homesense', 'marshalls', 'dollarama', 'canadian tire', 'rona ', 'home depot', 'lowes ', 'staples ',
         'nordstrom', 'simons', 'banana republic', 'gap ', 'old navy', 'j. crew', 'roots ',
         'sephora', 'ulta ', 'bath & body', 'the body shop',
-        'circle k', 'convenience', 'cashstar', 'gift card', 'scooped',
+        'circle k', 'convenience', 'cashstar', 'gift card', 'scooped', 'tj maxx', 'tjmaxx', 'tjx', 'ross ', 'ross dress', 'macy', 'macys', 'bloomingdale', 'neiman marcus', 'saks', 'kohls', 'kohl\'s', 'jcpenney', 'jc penney', 'burlington', 'five below', 'dollar general', 'dollar tree', 'family dollar', 'big lots', 'pier 1', 'pottery barn', 'crate & barrel', 'crate and barrel', 'williams sonoma', 'restoration hardware', 'rh ', 'wayfair', 'overstock', 'chewy', 'petco', 'petsmart', 'rei ', 'dick\'s sporting', 'primark', 'marks and spencer', 'john lewis', 'argos', 'currys', 'harvey norman',
       ]},
       { category: 'Entertainment', keywords: [
         'cineplex', 'cinemapark', 'cinema', 'theatre', 'theater', 'live nation', 'ticketmaster', 'eventbrite', 'stubhub',
@@ -1545,7 +1549,7 @@
       ]},
     ];
 
-    const CC_PAYMENT_KEYWORDS = ['visa payment', 'amex payment', 'mastercard payment', 'credit card payment', 'card payment', 'payment - thank you', 'payment received'];
+    const CC_PAYMENT_KEYWORDS = ['visa payment', 'amex payment', 'mastercard payment', 'credit card payment', 'card payment', 'payment - thank you', 'payment received', 'autopay', 'auto pay', 'automatic payment', 'online payment - thank', 'mobile payment - thank', 'web payment'];
 
     // ONLY truly internal same-bank transfers are skipped — everything else gets categorized
     const SKIP_KEYWORDS = [
@@ -1556,16 +1560,16 @@
       // Statement summary / sidebar lines — not actual transactions
       'minimum payment', 'minimum amount due', 'credit limit', 'available credit',
       'account balance', 'purchases & debits', 'total account balance', 'purchases and debits',
-      'interest charged', 'annual fee',
+      'interest charged', 'annual fee', 'finance charge', 'late fee', 'overlimit fee', 'foreign transaction fee', 'cash advance fee', 'returned payment fee', 'statement balance', 'promotional balance', 'total fees charged', 'total interest',
     ];
 
     // Income categories for deposit column
     const INCOME_SKIP = ['opening balance', 'closing balance', 'online transfer from', 'transfer from deposit'];
     const INCOME_CATEGORY_RULES = [
-      { category: 'Employment', keywords: ['payroll', 'salary', 'direct deposit', 'wages', 'paycheque', 'employer', 'restaurantb'] },
-      { category: 'Transfer In', keywords: ['e-transfer', 'autodeposit', 'interac', 'wire transfer', 'eft credit'] },
-      { category: 'Business Income', keywords: ['fees', 'invoice', 'consulting', 'inc.', 'corp', 'ltd', 'client', 'jenz', 'paybilt', 'paydirect'] },
-      { category: 'Government', keywords: ['cra', 'canada revenue', 'gst', 'hst', 'cerb', 'ei ', 'cpp', 'oas', 'trillium'] },
+      { category: 'Employment', keywords: ['payroll', 'salary', 'direct deposit', 'wages', 'paycheque', 'paycheck', 'employer', 'adp ', 'gusto', 'paychex', 'workday'] },
+      { category: 'Transfer In', keywords: ['e-transfer', 'autodeposit', 'interac', 'wire transfer', 'eft credit', 'zelle', 'venmo', 'cash app', 'cashapp', 'paypal', 'wise ', 'transferwise', 'revolut'] },
+      { category: 'Business Income', keywords: ['fees', 'invoice', 'consulting', 'inc.', 'corp', 'ltd', 'llc', 'client', 'stripe', 'square deposit', 'shopify payout'] },
+      { category: 'Government', keywords: ['cra', 'canada revenue', 'gst', 'hst', 'cerb', 'ei ', 'cpp', 'oas', 'trillium', 'irs ', 'tax refund', 'soc sec', 'social security', 'ssa ', 'treasury', 'hmrc', 'centrelink', 'ato '] },
     ];
 
     function isSkippable(description) {
@@ -1595,7 +1599,13 @@
       // Clinic/medical fallback
       { category: 'Health', pattern: /\b(dentist|dr\.\s|md\s|optom|chiro|physio|dental|orthodon)/i },
       // Restaurant / dining catch-all
-      { category: 'Food', pattern: /\b(cafe|caf\u00e9|bakery|patisserie|bistro|trattoria|ristorante|taqueria|cantina|brasserie|chophouse|steakhouse|brewpub|taphouse)\b/i },
+      { category: 'Food', pattern: /\b(cafe|caf\u00e9|bakery|patisserie|bistro|trattoria|ristorante|taqueria|cantina|brasserie|chophouse|steakhouse|brewpub|taphouse|pizzeria|osteria|gelateria|creperie)\b/i },
+      // Grocery store patterns
+      { category: 'Groceries', pattern: /\b(fresh market|food mart|super ?market|mini ?mart|green grocer)\b/i },
+      // Gas/fuel station patterns
+      { category: 'Transport', pattern: /\b(gas station|fuel|petrol|service station|truck stop|charging station|ev charg)\b/i },
+      // Utility bill patterns
+      { category: 'Bills & Loans', pattern: /\b(electric|water bill|gas bill|power company|energy|broadband)\b/i },
     ];
 
     function categorize(description) {
@@ -1703,20 +1713,34 @@
       // Auto-detect CSV source from column headers
       if (source === 'auto') {
         const hdrs = (result.meta.fields || []).join(' ').toLowerCase();
-        source = /withdrawal|debit|chequing|checking|deposit/i.test(hdrs) ? 'bank' : 'credit';
+        source = /withdrawal|debit|chequing|checking|deposit|savings|current.?account/i.test(hdrs) ? 'bank' : 'credit';
       }
+
+      // Detect column names once (outside loop for performance)
+      const headerKeys = rows.length > 0 ? Object.keys(rows[0]) : [];
+      const hDateKey = headerKeys.find(k => /date|posted|trans/i.test(k)) || headerKeys[0];
+      const hDescKey = headerKeys.find(k => /desc|narr|memo|detail|merchant|payee|name/i.test(k)) ||
+                       headerKeys.find(k => !/date|amount|debit|credit|balance|posted|type|category/i.test(k));
+      const hAmountKey = headerKeys.find(k => /^amount$/i.test(k));
+      const hDebitKey = headerKeys.find(k => /debit|withdrawal/i.test(k));
+      const hCreditKey = headerKeys.find(k => /credit|deposit/i.test(k));
+      const hTypeKey = headerKeys.find(k => /^(type|transaction.?type)$/i.test(k));
 
       for (const row of rows) {
         const keys = Object.keys(row);
-        const dateKey = keys.find(k => /date|posted|trans/i.test(k)) || keys[0];
-        const descKey = keys.find(k => /desc|narr|memo|detail|merchant|payee|name/i.test(k)) ||
-                        keys.find(k => !/date|amount|debit|credit|balance|posted/i.test(k));
+        const dateKey = hDateKey;
+        const descKey = hDescKey;
 
         let amount = 0;
         let isDeposit = false;
-        const amountKey = keys.find(k => /^amount$/i.test(k));
-        const debitKey = keys.find(k => /debit|withdrawal/i.test(k));
-        const creditKey = keys.find(k => /credit|deposit/i.test(k));
+        const amountKey = hAmountKey;
+        const debitKey = hDebitKey;
+        const creditKey = hCreditKey;
+        const typeKey = hTypeKey;
+
+        // Use Type column to detect payments/returns/credits
+        const txnType = typeKey ? String(row[typeKey] || '').toLowerCase().trim() : '';
+        const isReturnOrPayment = /return|refund|credit|payment|reversal/i.test(txnType);
 
         if (debitKey && creditKey) {
           // Separate debit/credit columns — detect which one has a value
@@ -1726,8 +1750,10 @@
           else if (cVal !== 0) { amount = Math.abs(cVal); isDeposit = true; }
         } else if (amountKey) {
           amount = parseFloat(String(row[amountKey]).replace(/[$,]/g, '')) || 0;
-          if (source === 'bank' && amount < 0) { amount = Math.abs(amount); isDeposit = false; }
+          if (isReturnOrPayment && amount > 0) { isDeposit = true; }
+          else if (source === 'bank' && amount < 0) { amount = Math.abs(amount); isDeposit = false; }
           else if (source === 'bank' && amount > 0) { isDeposit = true; }
+          else if (source === 'credit' && amount < 0) { isDeposit = true; amount = Math.abs(amount); }
         } else {
           for (const k of keys) {
             if (k === dateKey || k === descKey) continue;
@@ -1833,11 +1859,21 @@
           // If start month is later in the year than end month, it crossed a year boundary
           periodStartYear  = periodStartMonth > periodEndMonth ? periodEndYear - 1 : periodEndYear;
         } else {
-          // Last resort: grab any 4-digit year
-          const anyYr = fullText.match(/\b(20\d{2})\b/);
-          const yr = anyYr ? parseInt(anyYr[1], 10) : new Date().getFullYear();
-          periodStartYear = periodEndYear = yr;
-          periodStartMonth = 0; periodEndMonth = 11;
+          // Try numeric date range: "12/01/2025 - 01/01/2026" or "2025-12-01 through 2026-01-01"
+          const numPeriodPat = /(\d{1,2})[\/-](\d{1,2})[\/-](\d{4}).{1,30}?(\d{1,2})[\/-](\d{1,2})[\/-](\d{4})/;
+          const numPM = fullText.match(numPeriodPat);
+          if (numPM) {
+            periodStartMonth = parseInt(numPM[1], 10) - 1;
+            periodStartYear = parseInt(numPM[3], 10);
+            periodEndMonth = parseInt(numPM[4], 10) - 1;
+            periodEndYear = parseInt(numPM[6], 10);
+          } else {
+            // Last resort: grab any 4-digit year
+            const anyYr = fullText.match(/\b(20\d{2})\b/);
+            const yr = anyYr ? parseInt(anyYr[1], 10) : new Date().getFullYear();
+            periodStartYear = periodEndYear = yr;
+            periodStartMonth = 0; periodEndMonth = 11;
+          }
         }
       }
       // Given a parsed month index (0=Jan), return the correct calendar year.
@@ -1851,7 +1887,9 @@
 
       // Detect if this is a bank-style statement with Withdrawals/Deposits columns (EN + FR)
       const hasBankColumns = (/Withdrawals?\s*\(?\$?\)?/i.test(fullText) && /Deposits?\s*\(?\$?\)?/i.test(fullText))
-        || (/Retraits?\s*\(?\$?\)?/i.test(fullText) && /D[eé]p[oô]ts?\s*\(?\$?\)?/i.test(fullText));
+        || (/Retraits?\s*\(?\$?\)?/i.test(fullText) && /D[eé]p[oô]ts?\s*\(?\$?\)?/i.test(fullText))
+        || (/\bDebits?\b/i.test(fullText) && /\bCredits?\b/i.test(fullText) && /\bBalance\b/i.test(fullText))
+        || (/\bCharges?\b/i.test(fullText) && /\bPayments?\b/i.test(fullText) && /\bBalance\b/i.test(fullText));
       // Auto-detect source type when caller passed 'auto'
       if (source === 'auto') source = hasBankColumns ? 'bank' : 'credit';
 
@@ -1871,6 +1909,7 @@
       // ─── BANK COLUMN-AWARE PARSER ───
       if (hasBankColumns) {
         const dateItemRegex = /^(\d{1,2})\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)$/i;
+        const numDateRegex = /^(\d{1,2})[\/-](\d{1,2})(?:[\/-](\d{2,4}))?$/;
 
         // State persists ACROSS pages so multi-line entries spanning a page break work correctly
         let currentDate = null;
@@ -1904,12 +1943,13 @@
           let headerIdx = -1;
           for (let li = 0; li < lines.length; li++) {
             const strs = lines[li].items.map(i => i.str).join(' ');
-            if (/Withdrawals/i.test(strs) && /Deposits/i.test(strs)) {
+            const hasWD = /Withdrawals?|Debits?|Charges?/i.test(strs) && /Deposits?|Credits?|Payments?/i.test(strs);
+            if (hasWD) {
               for (const it of lines[li].items) {
                 if (/^Date$/i.test(it.str) && colDate === null) colDate = it.x;
-                else if (/^Description$/i.test(it.str) && colDesc === null) colDesc = it.x;
-                else if (/Withdrawals/i.test(it.str) && colW === null) colW = it.x;
-                else if (/Deposits/i.test(it.str) && colD === null) colD = it.x;
+                else if (/^(Description|Details?|Particulars?|Narrative)$/i.test(it.str) && colDesc === null) colDesc = it.x;
+                else if (/Withdrawals?|Debits?|Charges?/i.test(it.str) && colW === null) colW = it.x;
+                else if (/Deposits?|Credits?|Payments?/i.test(it.str) && colD === null) colD = it.x;
                 else if (/Balance/i.test(it.str) && colBal === null) colBal = it.x;
               }
               headerIdx = li;
@@ -1939,6 +1979,16 @@
                   const key = m[2].slice(0, 3).toLowerCase();
                   if (MONTHS[key] !== undefined) {
                     lineDate = new Date(yearForMonth(MONTHS[key]), MONTHS[key], parseInt(m[1], 10));
+                    break;
+                  }
+                }
+                // Also try numeric MM/DD or MM/DD/YYYY
+                const nm = it.str.replace(/\s+/g, '').match(numDateRegex);
+                if (nm) {
+                  const mm = parseInt(nm[1], 10), dd = parseInt(nm[2], 10);
+                  const yy = nm[3] ? (nm[3].length === 2 ? 2000 + parseInt(nm[3], 10) : parseInt(nm[3], 10)) : yearForMonth(mm - 1);
+                  if (mm >= 1 && mm <= 12 && dd >= 1 && dd <= 31) {
+                    lineDate = new Date(yy, mm - 1, dd);
                     break;
                   }
                 }
@@ -2049,7 +2099,7 @@
           if (isCCPayment(description)) continue; // skip CC payment entries on CC statements
 
           amount = Math.abs(amount);
-          if (amount <= 0 || amount > 50000) continue;
+          if (amount <= 0 || amount > 100000) continue;
 
           transactions.push({
             date, description,
